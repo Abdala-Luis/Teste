@@ -1,0 +1,7 @@
+SHOP ECONOMIC 01 — SITE EM ARQUIVOS NA MESMA PASTA
+
+Todos os ficheiros HTML incluem o CSS internamente. Não existe pasta assets nem dependência de style.css.
+
+Ficheiros: index.html, loja.html, aprendizagem.html, comunidade.html, sobre.html.
+
+Para publicar manualmente no GitHub, carregue todos os ficheiros na raiz do repositório. Abra index.html para testar. As fotografias e fontes externas necessitam de Internet. Produtos e preços são demonstrativos; não há pagamentos, login ou backend.
