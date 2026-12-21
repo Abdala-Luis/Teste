@@ -1,4 +1,6 @@
-# Project Master
+# AchaAqui
+
+Portal local de classificados e diretório de serviços, com interface pública e painel de gestão.
 
 ## Requisitos
 
@@ -6,14 +8,19 @@
 
 ## Executar
 
-Na raiz do projecto:
+Na raiz do projeto, configure o ambiente local (o arquivo `.env` não é versionado):
 
 ```powershell
 Copy-Item .env.example .env
+```
+
+Depois execute:
+
+```powershell
 docker compose up -d --build
 ```
 
-- Frontend: <http://localhost:3100>
+- Portal: <http://localhost:3100>
 - API: <http://localhost:4000>
 
 Para parar:
@@ -21,3 +28,5 @@ Para parar:
 ```powershell
 docker compose down
 ```
+
+O envio de email inicia em modo de registo. Configure SMTP no `.env` quando tiver credenciais próprias.
