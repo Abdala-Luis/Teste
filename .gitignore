@@ -3,3 +3,7 @@ node_modules/
 .next/
 dist/
 
+
+.cloudflare/
+node_modules/
+*.tsbuildinfo
