@@ -1,0 +1,98 @@
+{
+  "_CRgDdBep.js": {
+    "file": "_next/static/chunks/CRgDdBep.js",
+    "name": "cliente",
+    "imports": [
+      "_D1LBcbs1.js",
+      "_tTUAJOLu.js"
+    ]
+  },
+  "_D1LBcbs1.js": {
+    "file": "_next/static/chunks/D1LBcbs1.js",
+    "name": "rolldown-runtime"
+  },
+  "_bYG-X7cK.js": {
+    "file": "_next/static/chunks/bYG-X7cK.js",
+    "name": "vinext",
+    "imports": [
+      "_D1LBcbs1.js",
+      "_tTUAJOLu.js"
+    ]
+  },
+  "_tTUAJOLu.js": {
+    "file": "_next/static/chunks/tTUAJOLu.js",
+    "name": "framework",
+    "imports": [
+      "_D1LBcbs1.js"
+    ]
+  },
+  "virtual:vinext-app-browser-entry": {
+    "file": "_next/static/chunks/CxWfDidn.js",
+    "name": "index",
+    "src": "virtual:vinext-app-browser-entry",
+    "isEntry": true,
+    "imports": [
+      "_D1LBcbs1.js",
+      "_tTUAJOLu.js",
+      "_bYG-X7cK.js"
+    ],
+    "dynamicImports": [
+      "virtual:vinext-app-route-manifest"
+    ]
+  },
+  "virtual:vinext-app-route-manifest": {
+    "file": "_next/static/chunks/Crvooy-K.js",
+    "name": "_virtual_vinext-app-route-manifest",
+    "src": "virtual:vinext-app-route-manifest",
+    "isDynamicEntry": true
+  },
+  "virtual:vinext-client-reference-chunks": {
+    "file": "_next/static/chunks/CTuUNs-A.js",
+    "name": "_virtual_vinext-client-reference-chunks",
+    "src": "virtual:vinext-client-reference-chunks",
+    "isEntry": true,
+    "imports": [
+      "_bYG-X7cK.js"
+    ],
+    "dynamicImports": [
+      "virtual:vinext-client-reference-group-9cb10d2789",
+      "virtual:vinext-client-reference-module/15c18cfaeeff/layout-segment-context",
+      "virtual:vinext-client-reference-module/4417e6123acb/PaginaInicial"
+    ]
+  },
+  "virtual:vinext-client-reference-group-9cb10d2789": {
+    "file": "_next/static/chunks/DK0OF1qY.js",
+    "name": "_virtual_vinext-client-reference-group-9cb10d2789",
+    "src": "virtual:vinext-client-reference-group-9cb10d2789",
+    "isDynamicEntry": true,
+    "imports": [
+      "_D1LBcbs1.js",
+      "_bYG-X7cK.js",
+      "_tTUAJOLu.js",
+      "_CRgDdBep.js"
+    ]
+  },
+  "virtual:vinext-client-reference-module/15c18cfaeeff/layout-segment-context": {
+    "file": "_next/static/chunks/C2u7PMOJ.js",
+    "name": "layout-segment-context",
+    "src": "virtual:vinext-client-reference-module/15c18cfaeeff/layout-segment-context",
+    "isDynamicEntry": true,
+    "imports": [
+      "_D1LBcbs1.js",
+      "_bYG-X7cK.js",
+      "_tTUAJOLu.js"
+    ]
+  },
+  "virtual:vinext-client-reference-module/4417e6123acb/PaginaInicial": {
+    "file": "_next/static/chunks/DwESx3oK.js",
+    "name": "PaginaInicial",
+    "src": "virtual:vinext-client-reference-module/4417e6123acb/PaginaInicial",
+    "isDynamicEntry": true,
+    "imports": [
+      "_D1LBcbs1.js",
+      "_bYG-X7cK.js",
+      "_tTUAJOLu.js",
+      "_CRgDdBep.js"
+    ]
+  }
+}

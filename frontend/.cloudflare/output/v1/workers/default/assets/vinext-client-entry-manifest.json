@@ -1,0 +1,34 @@
+{
+  "appBrowserRuntime": "_next/static/chunks/CxWfDidn.js",
+  "appBrowserEntry": "_next/static/chunks/CxWfDidn.js",
+  "appRouteManifest": "_next/static/chunks/Crvooy-K.js",
+  "appClientReferenceChunks": {
+    "references": {
+      "15c18cfaeeff": 0,
+      "60f387d9e0f4": 1,
+      "bbb6142c7cbf": 1,
+      "4417e6123acb": 2
+    },
+    "modules": [
+      {
+        "file": "_next/static/chunks/C2u7PMOJ.js",
+        "imports": [],
+        "css": []
+      },
+      {
+        "file": "_next/static/chunks/DK0OF1qY.js",
+        "imports": [
+          "_next/static/chunks/CRgDdBep.js"
+        ],
+        "css": []
+      },
+      {
+        "file": "_next/static/chunks/DwESx3oK.js",
+        "imports": [
+          "_next/static/chunks/CRgDdBep.js"
+        ],
+        "css": []
+      }
+    ]
+  }
+}

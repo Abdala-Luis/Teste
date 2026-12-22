@@ -1,0 +1,1 @@
+import{C as e,T as t,y as n}from"../../index.js";var r=t(e(),1),i=new Map;function a({providerId:e,segmentMap:t,children:a}){let o=r.useRef(null),s=n(),c=function(e,t){return e?{...e,...t}:t}(o.current??(e?i.get(e)??null:null),t);return r.useEffect(()=>{o.current=c,e&&i.set(e,c)},[c,e]),s?r.createElement(s.Provider,{value:c},a):a}export{a as LayoutSegmentProvider};

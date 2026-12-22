@@ -1,0 +1,1 @@
+function e(e,t){if(!t)return e;let n=function(e){return`<!--vinext-client-trace-metadata:${e}:start-->`}(t),r=function(e){return`<!--vinext-client-trace-metadata:${e}:end-->`}(t),i=e.indexOf(n);if(i===-1)return e;let a=e.indexOf(r,i+n.length);return a===-1?e:e.slice(0,i)+e.slice(a+r.length)}export{e as stripClientTraceMetadataBlock};

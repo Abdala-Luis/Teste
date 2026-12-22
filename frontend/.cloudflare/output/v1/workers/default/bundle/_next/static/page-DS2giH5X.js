@@ -1,0 +1,1 @@
+import{t as e}from"./server-B6H3Ydn0.js";import{t}from"./framework~index~layout~page-C7El12Xv.js";var n=e(()=>{throw Error(`Unexpectedly client reference export 'PaginaInicial' is called on server`)},`4417e6123acb`,`PaginaInicial`),r=t();function i(){return r.jsx(n,{})}export{i as default};
